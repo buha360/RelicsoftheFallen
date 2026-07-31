@@ -1,0 +1,11 @@
+{
+  "music.fallen_king_hall": {
+    "subtitle": "subtitles.relicsofthefallen.fallen_king_hall_music",
+    "sounds": [
+      {
+        "name": "relicsofthefallen:music/fallen_king_hall",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "relicsofthefallen:stormbound_sanctum",
+      "required": false
+    }
+  ]
+}

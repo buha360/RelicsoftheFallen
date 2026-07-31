@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "relicsofthefallen:block/fallen_king_banner_ruined" },
+    "facing=east":  { "model": "relicsofthefallen:block/fallen_king_banner_ruined", "y": 90 },
+    "facing=south": { "model": "relicsofthefallen:block/fallen_king_banner_ruined", "y": 180 },
+    "facing=west":  { "model": "relicsofthefallen:block/fallen_king_banner_ruined", "y": 270 }
+  }
+}

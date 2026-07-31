@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "relicsofthefallen:ancient_map_target",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "relicsofthefallen:item/ancient_map"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "relicsofthefallen:item/ancient_map_filled",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": -1
+        },
+        {
+          "type": "minecraft:map_color",
+          "default": 5393476
+        }
+      ]
+    }
+  }
+}

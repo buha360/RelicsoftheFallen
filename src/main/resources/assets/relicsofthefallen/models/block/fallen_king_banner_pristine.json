@@ -1,0 +1,6 @@
+{
+  "parent": "relicsofthefallen:block/fallen_king_wall_banner",
+  "textures": {
+    "banner": "relicsofthefallen:block/fallen_king_banner_pristine"
+  }
+}

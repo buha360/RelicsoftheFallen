@@ -1,0 +1,32 @@
+{
+  "itemGroup.relicsofthefallen.main": "Relics of the Fallen",
+  "item.relicsofthefallen.ancient_map": "Ancient Map",
+  "item.relicsofthefallen.excalibur": "Excalibur",
+  "key.category.relicsofthefallen.abilities": "Relics of the Fallen - Abilities",
+  "key.relicsofthefallen.excalibur_sweep": "Excalibur Crescent Sweep",
+  "block.relicsofthefallen.arena_controller": "Arena Controller",
+  "entity.relicsofthefallen.fallen_king": "The Fallen King",
+  "entity.relicsofthefallen.fallen_subject": "Zombified Subject",
+  "entity.relicsofthefallen.embedded_excalibur": "Excalibur in the Stone",
+  "message.relicsofthefallen.excalibur.drawn": "You draw Excalibur from the stone.",
+
+  "legend.relicsofthefallen.fallen_king": "Hall of the Fallen King",
+  "legend.relicsofthefallen.stormbound_titan": "Stormbound Sanctum",
+  "legend.relicsofthefallen.drowned_herald": "Drowned Palace",
+
+  "tooltip.relicsofthefallen.ancient_map.dormant": "Its faded markings conceal a forgotten place.",
+  "tooltip.relicsofthefallen.ancient_map.use": "Right-click to decipher",
+  "tooltip.relicsofthefallen.ancient_map.destination": "Destination: %s",
+  "tooltip.relicsofthefallen.ancient_map.unknown": "Destination: Unknown",
+
+  "message.relicsofthefallen.ancient_map.overworld_only": "The ancient ink only answers beneath the Overworld sky.",
+  "message.relicsofthefallen.ancient_map.no_destination": "The ink shifts, but cannot find a forgotten hall nearby.",
+  "message.relicsofthefallen.ancient_map.revealed": "The map reveals %s.",
+
+  "message.relicsofthefallen.arena.echo_stirs": "An echo of the hall's former glory stirs...",
+  "message.relicsofthefallen.arena.glory_restored": "For one impossible moment, the Fallen King's hall stands whole again.",
+  "message.relicsofthefallen.arena.focus_throne": "Something awakens beyond the throne.",
+
+  "music.relicsofthefallen.fallen_king_hall": "Echoes of the Fallen Hall",
+  "subtitles.relicsofthefallen.fallen_king_hall_music": "Echoes linger through the fallen hall"
+}

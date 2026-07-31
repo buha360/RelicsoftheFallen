@@ -1,0 +1,32 @@
+{
+  "itemGroup.relicsofthefallen.main": "Relics of the Fallen",
+  "item.relicsofthefallen.ancient_map": "Ősi térkép",
+  "item.relicsofthefallen.excalibur": "Excalibur",
+  "key.category.relicsofthefallen.abilities": "Relics of the Fallen - Képességek",
+  "key.relicsofthefallen.excalibur_sweep": "Excalibur félholdvágás",
+  "block.relicsofthefallen.arena_controller": "Arénavezérlő",
+  "entity.relicsofthefallen.fallen_king": "A Bukott Király",
+  "entity.relicsofthefallen.fallen_subject": "Zombifikálódott alattvaló",
+  "entity.relicsofthefallen.embedded_excalibur": "Excalibur a kőben",
+  "message.relicsofthefallen.excalibur.drawn": "Kihúztad az Excaliburt a kőből.",
+
+  "legend.relicsofthefallen.fallen_king": "A bukott király csarnoka",
+  "legend.relicsofthefallen.stormbound_titan": "Viharbilincs szentély",
+  "legend.relicsofthefallen.drowned_herald": "Elsüllyedt palota",
+
+  "tooltip.relicsofthefallen.ancient_map.dormant": "Kifakult jelei egy elfeledett helyet rejtenek.",
+  "tooltip.relicsofthefallen.ancient_map.use": "Jobb kattintás a megfejtéshez",
+  "tooltip.relicsofthefallen.ancient_map.destination": "Úti cél: %s",
+  "tooltip.relicsofthefallen.ancient_map.unknown": "Úti cél: ismeretlen",
+
+  "message.relicsofthefallen.ancient_map.overworld_only": "Az ősi tinta csak a Felszín égboltja alatt válaszol.",
+  "message.relicsofthefallen.ancient_map.no_destination": "A tinta megmozdul, de nem talál elfeledett csarnokot a közelben.",
+  "message.relicsofthefallen.ancient_map.revealed": "A térkép felfedi ezt a helyet: %s.",
+
+  "message.relicsofthefallen.arena.echo_stirs": "A csarnok egykori pompájának visszhangja megmozdul...",
+  "message.relicsofthefallen.arena.glory_restored": "Egy lehetetlen pillanatra a Bukott Király csarnoka újra teljes pompájában áll.",
+  "message.relicsofthefallen.arena.focus_throne": "Valami felébred a trón mögött.",
+
+  "music.relicsofthefallen.fallen_king_hall": "A bukott csarnok visszhangjai",
+  "subtitles.relicsofthefallen.fallen_king_hall_music": "Visszhangok járják át a bukott csarnokot"
+}

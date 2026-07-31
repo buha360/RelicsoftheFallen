@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "relicsofthefallen:drowned_palace",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#banner"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 15.5],
+      "to": [16, 16, 15.75],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 0, 16, 8], "texture": "#banner" },
+        "south": { "uv": [0, 0, 16, 8], "texture": "#banner" }
+      }
+    },
+    {
+      "from": [0, -16, 15.5],
+      "to": [16, 0, 15.75],
+      "shade": false,
+      "faces": {
+        "north": { "uv": [0, 8, 16, 16], "texture": "#banner" },
+        "south": { "uv": [0, 8, 16, 16], "texture": "#banner" }
+      }
+    }
+  ]
+}
